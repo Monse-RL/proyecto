@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vinculación Escolar — Proyecto de Estadía</title>
+  <meta name="description" content="Portal de Vinculación Escolar para estudiantes en estadía." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1>Vinculación Escolar</h1>
+      <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#formulario">Formulario</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero container">
+      <h2>Proyecto de Estadía</h2>
+      <p>Portal simple y funcional para comunicación con Vinculación.</p>
+      <a class="btn" href="#formulario">Ir al formulario</a>
+    </section>
+
+    <section id="formulario" class="container card">
+      <h3>Formulario para alumnos</h3>
+      <!-- Si quieres que envíe por correo, usa mailto en action (requiere cliente de correo instalado) -->
+      <!-- <form action="mailto:vinculacion@tu-institucion.edu.mx" method="post" enctype="text/plain"> -->
+      <form id="form-estadia" novalidate>
+        <div class="grid">
+          <label>
+            Nombre completo
+            <input type="text" name="nombre" required placeholder="Nombre y apellidos" />
+          </label>
+          <label>
+            Matrícula
+            <input type="text" name="matricula" required placeholder="XXXXXX" />
+          </label>
+        </div>
+        <div class="grid">
+          <label>
+            Correo institucional
+            <input type="email" name="correo" required placeholder="usuario@institucion.edu.mx" />
+          </label>
+          <label>
+            Programa / Carrera
+            <input type="text" name="carrera" required placeholder="Ing. en Tecnologías de la Información" />
+          </label>
+        </div>
+        <label>
+          Mensaje para Vinculación
+          <textarea name="mensaje" rows="5" placeholder="Escribe tu consulta o solicitud..." required></textarea>
+        </label>
+
+        <div class="row">
+          <button type="submit" class="btn">Enviar</button>
+          <span id="form-status" class="status" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+
+    <section id="contacto" class="container">
+      <h3>Contacto</h3>
+      <ul class="contacto">
+        <li><strong>Correo:</strong> <a href="mailto:vinculacion@tu-institucion.edu.mx">vinculacion@tu-institucion.edu.mx</a></li>
+        <li><strong>Horario:</strong> Lun–Vie, 9:00–17:00</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>Proyecto de Estadía — Vinculación Escolar</small>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
